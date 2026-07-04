@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trung Tâm Anh Ngữ Apex Academy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. HEADER ELEMENT -->
+    <header>
+        <div class="header-container">
+            <div class="logo-section">
+                <!-- LOGO TRUNG TÂM -->
+                <img src="https://images.unsplash.com/photo-1546410531-bb4caa6b424d?w=100&auto=format&fit=crop&q=60" alt="Apex Logo" class="logo-img">
+                <div class="brand-name">
+                    <h1>APEX ACADEMY</h1>
+                    <p>Chìa Khóa Vàng Đến Tương Lai</p>
+                </div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#intro">Giới Thiệu</a></li>
+                    <li><a href="#courses">Khóa Học</a></li>
+                    <li><a href="#registration">Đăng Ký Khóa Học</a></li> <!-- Đã sửa tại đây -->
+                    <li><a href="#footer">Liên Hệ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 2. CONTAINER ELEMENT -->
+    <div class="container">
+
+        <!-- KHU VỰC: GIỚI THIỆU -->
+        <section id="intro" class="intro-section">
+            <div class="intro-text">
+                <h2>Về Chúng Tôi</h2>
+                <p>Chào mừng bạn đến với <strong>Trung Tâm Anh Ngữ Apex Academy</strong>, nơi kiến tạo nền tảng ngôn ngữ vững chắc cho mọi thế hệ học viên. Với hơn 10 năm kinh nghiệm, chúng tôi tự hào mang lại môi trường học tập chuẩn quốc tế.</p>
+                <p>Đội ngũ 100% giáo viên bản ngữ giàu kinh nghiệm, kết hợp cùng phương pháp giảng dạy tương tác phản xạ tự nhiên sẽ giúp học viên tự tin làm chủ tiếng Anh trong thời gian ngắn nhất.</p>
+            </div>
+            <div class="intro-image">
+                <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?w=500&auto=format&fit=crop&q=80" alt="Lớp học tại Apex Academy" class="main-intro-img">
+            </div>
+        </section>
+
+        <!-- KHU VỰC: KHÓA HỌC -->
+        <section id="courses" class="courses-section">
+            <h2>Các Khóa Học Nổi Bật</h2>
+            <div class="course-grid">
+                
+                <!-- Khóa học số 1 -->
+                <div class="course-card">
+                    <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=400&auto=format&fit=crop&q=80" alt="Luyện thi IELTS" class="course-card-img">
+                    <div class="course-info">
+                        <h3>Luyện Thi IELTS</h3>
+                        <p>Cam kết đầu ra từ 6.5+ đến 8.0+. Lộ trình tinh gọn, rèn luyện toàn diện 4 kỹ năng chuyên sâu.</p>
+                        <div class="course-meta">
+                            <span>Từ 4.500.000đ</span>
+                            <span class="course-duration">3 tháng</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Khóa học số 2 -->
+                <div class="course-card">
+                    <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=400&auto=format&fit=crop&q=80" alt="Tiếng Anh Giao Tiếp" class="course-card-img">
+                    <div class="course-info">
+                        <h3>Tiếng Anh Giao Tiếp</h3>
+                        <p>Phản xạ nhanh, chuẩn hóa phát âm cùng giáo viên bản xứ. Thích hợp cho người đi làm.</p>
+                        <div class="course-meta">
+                            <span>Từ 3.200.000đ</span>
+                            <span class="course-duration">2 tháng</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Khóa học số 3 -->
+                <div class="course-card">
+                    <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&auto=format&fit=crop&q=80" alt="Tiếng Anh Trẻ Em" class="course-card-img">
+                    <div class="course-info">
+                        <h3>Tiếng Anh Trẻ Em</h3>
+                        <p>Vừa học vừa chơi thông qua các bài hát, trò chơi tư duy giúp trẻ khơi dậy tiềm năng ngôn ngữ.</p>
+                        <div class="course-meta">
+                            <span>Từ 3.800.000đ</span>
+                            <span class="course-duration">4 tháng</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- KHU VỰC: DANH SÁCH ĐĂNG KÝ KHÓA HỌC -->
+        <section id="registration" class="export-section">
+            <div class="export-header">
+                <h3>Danh Sách Đăng Ký Khóa Học</h3> <!-- Đã sửa tại đây -->
+                <button class="btn-export" onclick="exportTableToExcel('registration-table', 'Danh_Sach_Dang_Ky_Khoa_Hoc')">
+                    📊 Xuất dữ liệu Excel
+                </button>
+            </div>
+            
+            <div class="table-responsive">
+                <table id="registration-table">
+                    <thead>
+                        <tr>
+                            <th>STT</th>
+                            <th>Họ và Tên</th>
+                            <th>Số Điện Thoại</th>
+                            <th>Khóa Học Đăng Ký</th>
+                            <th>Ngày Đăng Ký</th>
+                            <th>Hình Thức</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Nguyễn Văn A</td>
+                            <td>0901234xxx</td>
+                            <td>Luyện Thi IELTS Cam Kết 6.5+</td>
+                            <td>02/07/2026</td>
+                            <td>Trực tiếp tại trung tâm</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Trần Thị B</td>
+                            <td>0912345xxx</td>
+                            <td>Tiếng Anh Giao Tiếp Trôi Chảy</td>
+                            <td>03/07/2026</td>
+                            <td>Đăng ký trực tuyến</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Lê Hoàng C</td>
+                            <td>0987654xxx</td>
+                            <td>Tiếng Anh Trẻ Em Smart Kids</td>
+                            <td>04/07/2026</td>
+                            <td>Đăng ký trực tuyến</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Phạm Minh D</td>
+                            <td>0934567xxx</td>
+                            <td>Luyện Thi TOEIC Mục Tiêu 750+</td>
+                            <td>04/07/2026</td>
+                            <td>Trực tiếp tại trung tâm</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- 3. FOOTER ELEMENT -->
+    <footer id="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h4>Apex Academy</h4>
+                <p>Hệ thống Trung tâm Anh ngữ hàng đầu, mang lại giá trị thực chất và định hướng toàn cầu cho học viên.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Liên Kết</h4>
+                <ul>
+                    <li><a href="#intro">Giới thiệu</a></li>
+                    <li><a href="#courses">Khóa học</a></li>
+                    <li><a href="#registration">Đăng ký khóa học</a></li> <!-- Đã sửa tại đây -->
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Thông Tin Liên Hệ</h4>
+                <p>📍 Địa chỉ: 123 Đường Nguyễn Huệ, Quận 1, TP. Hồ Chí Minh</p>
+                <p>📞 Hotline: 1900 xxxx</p>
+                <p>✉️ Email: info@apexacademy.edu.vn</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Apex Academy. All rights reserved. Designed with ❤️
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
